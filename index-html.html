@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XV Años | Alexa Giselle Mora Martínez</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Montserrat,sans-serif;background:#f5fbff;color:#333}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(#ffffffcc,#ffffffcc),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80') center/cover}
+.box{background:#fff;padding:40px;border-radius:24px;max-width:900px;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+h1,h2{font-family:'Cormorant Garamond',serif;color:#4b8fc7}
+section{padding:60px 20px;max-width:1100px;margin:auto}
+.card{background:#fff;padding:25px;border-radius:18px;box-shadow:0 6px 20px rgba(0,0,0,.1);margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.btn{background:#4b8fc7;color:#fff;padding:12px 20px;border-radius:30px;text-decoration:none}
+.qr img{width:180px}
+footer{background:#4b8fc7;color:#fff;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<div class="hero"><div class="box">
+<h2>Mis XV Años</h2>
+<h1>Alexa Giselle Mora Martínez</h1>
+<p>Sábado 15 de Agosto de 2026</p>
+<div id="countdown"></div>
+</div></div>
+
+<section>
+<h2>Padres</h2>
+<div class="grid">
+<div class="card">Jaime Eduardo Mora Villanueva</div>
+<div class="card">Alejandra Martínez Valdés</div>
+</div>
+</section>
+
+<section>
+<h2>Padrinos de Honor</h2>
+<div class="grid">
+<div class="card">Paola Martínez Valdés</div>
+<div class="card">David Flores Suárez</div>
+</div>
+</section>
+
+<section>
+<h2>Ceremonia Religiosa</h2>
+<div class="card">
+18:00 hrs<br>
+Capilla de Nuestra Señora del Carmen (La Sabatina)<br>
+Av. Pedro Antonio de los Santos 30, San Miguel Chapultepec
+</div>
+</section>
+
+<section>
+<h2>Recepción</h2>
+<div class="card">
+19:00 hrs<br>
+Gran Salón del Valle<br>
+Av. Coyoacán 39, Colonia Valle Norte
+</div>
+</section>
+
+<section>
+<h2>Confirmar Asistencia</h2>
+<a class="btn" href="https://wa.me/525530069964">WhatsApp RSVP</a>
+</section>
+
+<section>
+<h2>Mesa de Regalos</h2>
+<div class="card">
+Regalo físico de tu elección o lluvia de sobres.<br><br>
+Titular: Alejandra Martínez Valdés<br>
+Banco: Banamex<br>
+CLABE: 002180905348595960
+</div>
+</section>
+
+<section class="qr">
+<h2>Código QR RSVP</h2>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://wa.me/525530069964">
+</section>
+
+<footer>
+Alexa Giselle Mora Martínez · XV Años 2026
+</footer>
+
+<script>
+const target = new Date("2026-08-15T18:00:00").getTime();
+setInterval(()=>{
+const now=new Date().getTime();
+const d=target-now;
+const days=Math.floor(d/86400000);
+const hrs=Math.floor((d%86400000)/3600000);
+const min=Math.floor((d%3600000)/60000);
+document.getElementById('countdown').innerHTML=`Faltan ${days} días ${hrs} horas ${min} minutos`;
+},1000);
+</script>
+</body>
+</html>
